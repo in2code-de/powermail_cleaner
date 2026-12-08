@@ -12,14 +12,15 @@ The features are:
 * inform receivers about upcoming deletions of mails
 * (force) delete old mails including files after a certain period of time vi command or scheduler task 
 
-> :warning: **TYPO3 13 compatibility**\
-> See [EAP page (DE)](https://www.in2code.de/agentur/typo3-extensions/early-access-programm/) or [EAP page (EN)](https://www.in2code.de/en/agency/typo3-extensions/early-access-program/) for more information how to get access to a TYPO3 13 version
+> :warning: **TYPO3 14 compatibility**\
+> See [EAP page (DE)](https://www.in2code.de/produkte/early-access-programm/) or [EAP page (EN)](https://www.in2code.de/en/agency/typo3-extensions/early-access-program/) for more information how to get access to a TYPO3 14 version
 
 ## Support
+
 This TYPO3 Extension is free to use. We as in2code and our developers highly appreciate your feedback and work hard to improve our extensions.
 To do so, in2code provides two extra days per month for coding and developing (Coding Night and Freaky Friday). During these days our more than 20 developers spend their time with improvements and updates for this and other extensions.
 
-You can support our work [here](https://www.in2code.de/extensionsupport).
+You can support our work [here](https://www.in2code.de/en/products/open-source-extensions/).
 
 Thank you very much in advance.
 
@@ -28,13 +29,21 @@ Your in2code Team
 
 ## Version Matrix
 
-| Branch | PM - Cleaner | Powermail    | TYPO3 |
-|--------|--------------|--------------|-------| 
-| master | 13           | ^13          | ^13   |
-| v12    | 12.0.0       | ^12.0        | ^12.4 |
-| v4     | 4.0.0        | ^10.7        | ^11.5 |
-| v3     | 3.0.0        | ^8.0         | ^10.4 |
-| v2     | 2.0.0        | ^6.2,  ^7.,4 | ^9.5  |
+| Branch   | PM - Cleaner | Powermail    | TYPO3 |
+|----------|--------------|--------------|-------| 
+| main     | 14           | ^14          | ^14   |
+| typo3_13 | 13           | ^13          | ^13   |
+| v12      | 12.0.0       | ^12.0        | ^12.4 |
+| v4       | 4.0.0        | ^10.7        | ^11.5 |
+| v3       | 3.0.0        | ^8.0         | ^10.4 |
+| v2       | 2.0.0        | ^6.2,  ^7.,4 | ^9.5  |
+
+For TYPO3 versions starting with version 15 there will be a adjusted release policy. 
+
+Version 14 and 15 are available via in2code EAP (Early Access Program). It will be make public nine months after the respective TYPO3 core LTS release. 
+
+From version 16 on it will be only part of EXT:powermail-pro. The functionality of powermail_cleaner is already included in EXT:powermail-pro, so you 
+can profit already also from the other features of powermail pro. For more information, have a look at https://www.in2code.de/en/products/powermail-pro/ 
 
 ## Installation
 
